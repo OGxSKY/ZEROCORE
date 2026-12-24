@@ -42,7 +42,7 @@ object CodeLanguageCatalog {
             id = "typescript", name = "TypeScript", extension = "ts",
             runCommand = "npx ts-node main.ts", checkBinary = "node",
             apkPackage = "nodejs npm", aptPackage = "nodejs npm",
-            template = "const greet = (name: string): string => `Hello ${name} from ZEROCORE!`;\nconsole.log(greet('TypeScript'));\n"
+            template = "const greet = (name: string): string => `Hello \${name} from ZEROCORE!`;\nconsole.log(greet('TypeScript'));\n"
         ),
         CodeLanguage(
             id = "bash", name = "Bash / Shell", extension = "sh",
