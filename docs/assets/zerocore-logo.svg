@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ZEROCORE Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0F1C"/>
+      <stop offset="50%" stop-color="#111426"/>
+      <stop offset="100%" stop-color="#0A0C16"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#22D3EE" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0A0C16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="48%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="hexStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#1E2340" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Tile -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bgGrad)"/>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#coreGlow)"/>
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="url(#borderGrad)" stroke-width="4"/>
+
+  <!-- Subtle Circuit Pins (Cardinal & Diagonal) -->
+  <g stroke="#3B3F6B" stroke-width="5" stroke-linecap="round" opacity="0.75">
+    <line x1="256" y1="68" x2="256" y2="100"/>
+    <line x1="256" y1="412" x2="256" y2="444"/>
+    <line x1="72" y1="256" x2="106" y2="256"/>
+    <line x1="406" y1="256" x2="440" y2="256"/>
+    <line x1="112" y1="146" x2="140" y2="164"/>
+    <line x1="372" y1="164" x2="400" y2="146"/>
+    <line x1="112" y1="366" x2="140" y2="348"/>
+    <line x1="372" y1="348" x2="400" y2="366"/>
+  </g>
+  <g fill="#22D3EE" opacity="0.85">
+    <circle cx="256" cy="64" r="5"/>
+    <circle cx="256" cy="448" r="5"/>
+    <circle cx="68" cy="256" r="5"/>
+    <circle cx="444" cy="256" r="5"/>
+  </g>
+  <g fill="#A78BFA" opacity="0.85">
+    <circle cx="108" cy="144" r="4"/>
+    <circle cx="404" cy="144" r="4"/>
+    <circle cx="108" cy="368" r="4"/>
+    <circle cx="404" cy="368" r="4"/>
+  </g>
+
+  <!-- Outer Hexagonal Silicon Frame -->
+  <polygon points="256,100 391,178 391,334 256,412 121,334 121,178"
+           fill="#0F1222" fill-opacity="0.92"
+           stroke="url(#hexStroke)" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Inner Precision Hex Ring -->
+  <polygon points="256,124 370,190 370,322 256,388 142,322 142,190"
+           fill="none" stroke="#262B4A" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Precision Geometric Z Core -->
+  <polygon points="184,186 328,186 328,218 232,294 328,294 328,326 184,326 184,294 280,218 184,218"
+           fill="url(#accentGrad)"/>
+
+  <!-- Central Energy Diamond Cutout Accent -->
+  <polygon points="256,238 274,256 256,274 238,256" fill="#0D0F1C"/>
+  <polygon points="256,245 267,256 256,267 245,256" fill="#22D3EE"/>
+
+  <!-- Corner Highlight Ticks on Hex Vertices -->
+  <circle cx="256" cy="100" r="6" fill="#C4B5FD"/>
+  <circle cx="256" cy="412" r="6" fill="#22D3EE"/>
+</svg>

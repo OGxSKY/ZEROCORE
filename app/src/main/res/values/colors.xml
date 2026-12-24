@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zc_bg">#0B0D17</color>
+    <color name="zc_surface">#131626</color>
+    <color name="zc_accent">#8B5CF6</color>
+    <color name="zc_cyan">#22D3EE</color>
+</resources>

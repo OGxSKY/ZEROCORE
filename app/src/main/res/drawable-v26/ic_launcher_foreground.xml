@@ -1,0 +1,66 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <!-- Adaptive icon safe zone: centered ~62% scale -->
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.72"
+        android:scaleY="0.72">
+        <!-- Circuit Pins -->
+        <path
+            android:pathData="M256,68L256,100M256,412L256,444M72,256L106,256M406,256L440,256M112,146L140,164M372,164L400,146M112,366L140,348M372,348L400,366"
+            android:strokeColor="#4A5080"
+            android:strokeWidth="7"
+            android:strokeLineCap="round"/>
+        <!-- Outer Pin Nodes -->
+        <path android:fillColor="#22D3EE"
+            android:pathData="M256,64m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0M256,448m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0M68,256m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0M444,256m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0"/>
+        <!-- Outer Hex Silicon Frame -->
+        <path
+            android:pathData="M256,100L391,178L391,334L256,412L121,334L121,178Z"
+            android:fillColor="#EE0F1222"
+            android:strokeWidth="12"
+            android:strokeLineJoin="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="121"
+                    android:startY="100"
+                    android:endX="391"
+                    android:endY="412">
+                    <item android:color="#A78BFA" android:offset="0.0"/>
+                    <item android:color="#6366F1" android:offset="0.5"/>
+                    <item android:color="#22D3EE" android:offset="1.0"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- Inner Hex Ring -->
+        <path
+            android:pathData="M256,126L368,191L368,321L256,386L144,321L144,191Z"
+            android:strokeColor="#2B3154"
+            android:strokeWidth="4"
+            android:strokeLineJoin="round"/>
+        <!-- Geometric Z Core -->
+        <path android:pathData="M182,184L330,184L330,218L232,294L330,294L330,328L182,328L182,294L280,218L182,218Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="182"
+                    android:startY="184"
+                    android:endX="330"
+                    android:endY="328">
+                    <item android:color="#C4B5FD" android:offset="0.0"/>
+                    <item android:color="#8B5CF6" android:offset="0.48"/>
+                    <item android:color="#22D3EE" android:offset="1.0"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- Center Diamond Core -->
+        <path android:fillColor="#0D0F1C" android:pathData="M256,236L276,256L256,276L236,256Z"/>
+        <path android:fillColor="#22D3EE" android:pathData="M256,244L268,256L256,268L244,256Z"/>
+    </group>
+</vector>

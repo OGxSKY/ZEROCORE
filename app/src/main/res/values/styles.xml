@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ZEROCORE" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/zc_bg</item>
+        <item name="android:statusBarColor">@color/zc_bg</item>
+        <item name="android:navigationBarColor">@color/zc_surface</item>
+        <item name="android:colorPrimary">@color/zc_accent</item>
+        <item name="android:colorAccent">@color/zc_cyan</item>
+        <item name="android:textColorPrimary">#F1F5F9</item>
+        <item name="android:textColorSecondary">#94A3B8</item>
+    </style>
+</resources>
